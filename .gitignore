@@ -1,0 +1,21 @@
+# Local environment, secrets, and transient output
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+logs/
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+node_modules/
+dist/
+build/
+*.egg-info/
+.coverage
+coverage.xml
+.DS_Store
+Thumbs.db
